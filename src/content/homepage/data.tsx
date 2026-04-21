@@ -16,16 +16,12 @@ export const content = {
     ]
   },
   logoSection: {
-    title:
-      'Used by teams building agent payments, stablecoin settlement workflows, and always-on market plumbing.',
+    title: 'Case Studies',
     logos: [
       {
-        src: 'https://www.gstatic.com/marketing-cms/assets/images/86/b7/8533a624471c9666a0bb407af3ec/google-logo.png',
-        alt: 'Celestia'
-      },
-      {
-        src: '',
-        alt: 'Celestia'
+        src: '/logos/collect.svg',
+        alt: 'Collect',
+        href: 'https://drive.google.com/file/d/1ouTiEgSQfRDGZDUeWRr7nDlpR24JpMJ4/preview'
       }
     ]
   },
@@ -269,7 +265,7 @@ export const content = {
       {
         title: 'ev-abci',
         text: 'Compatibility layer for Cosmos SDK execution environment.'
-      },
+      }
     ],
     cta: [
       {
