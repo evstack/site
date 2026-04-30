@@ -22,6 +22,11 @@ export const content = {
         src: '/logos/collect.svg',
         alt: 'Collect',
         href: 'https://drive.google.com/file/d/1ouTiEgSQfRDGZDUeWRr7nDlpR24JpMJ4/preview'
+      },
+      {
+        src: '/logos/xo.svg',
+        alt: 'XO Market',
+        href: 'https://drive.google.com/file/d/1xFs25gTqWMiqTqmFyvDHDqBHImEkmsKb/preview'
       }
     ]
   },
